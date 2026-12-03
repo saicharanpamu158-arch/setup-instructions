@@ -1,0 +1,33 @@
+****************To delete the docker image************************
+To delete docker image- docker rmi mcp-chat-app:1.0
+if docker image is being used by a container
+  stop the container- docker stop mcp
+  remove the container-  docker rm mcp
+  Remove the image  docker rmi mcp-chat-app:1.0
+docker images
+
+
+docker build -t mcp-chat-app:1.0
+docker run -d --name mcp -p 8081:8000 mcp-chat-app:1.0
+docker ps- to see container
+
+once container created it will run backend fastapi- execute request
+
+ruff check .
+
+ruff check project_backend.py models.py server.py ui_calls_api.py
+
+
+***********push
+docker tag mcp-chat-app:1.0 sai158/mcp-chat-app:1.0--- creates tag for the same image
+
+
+***************docker commands**************************************
+1. docker start mcp
+2. docker stop mcp
+3.docker ps- check running containers
+4. check all containers docker ps -a
+5.view container logs  docker logs mcp
+docker restart mcp
+-------------------------------------------------------------------------------------------------------------
+
