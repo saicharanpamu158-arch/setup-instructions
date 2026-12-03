@@ -30,4 +30,47 @@ docker tag mcp-chat-app:1.0 sai158/mcp-chat-app:1.0--- creates tag for the same 
 5.view container logs  docker logs mcp
 docker restart mcp
 -------------------------------------------------------------------------------------------------------------
+*************************Next step: Connect your local project to GitHub*********************************
+Run this first:
+git init
+This initializes Git tracking in your local project folder.
 
+Step 2: Add GitHub as the remote repository
+Copy and run:
+git remote add origin https://github.com/saicharanpamu158-arch/mcp-chatbot-app.git
+
+
+git remote add origin https://github.com/saicharanpamu158-arch/mcp-chatbot-app.git
+- Your local project is now configured to communicate with GitHub.
+
+Step 3: Verify the connection
+Run:
+git remote -v
+
+
+Expected output:
+origin  https://github.com/saicharanpamu158-arch/mcp-chatbot-app.git (fetch)
+origin  https://github.com/saicharanpamu158-arch/mcp-chatbot-app.git (push)
+
+step 4
+tells which files shoudl not be uploaded
+git add .
+
+5
+Verify staged files
+git status
+
+remove cache files
+git rm -r --cached __pycache__
+
+7.
+git add .
+*********************************************************************
+: Create your first Git commit
+Run:
+git commit -m "Initial commit - MCP Chatbot App with Docker and CI CD"
+A commit saves a snapshot of your staged project files in your local Git repository.
+It does not upload anything to GitHub yet.
+************configure git 
+git config --global user.name "Saicharan Pamu"
+git config --global user.email "YOUR_GITHUB_EMAIL"
