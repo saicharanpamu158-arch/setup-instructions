@@ -67,10 +67,70 @@ git rm -r --cached __pycache__
 git add .
 *********************************************************************
 : Create your first Git commit
-Run:
+Run: u get error
 git commit -m "Initial commit - MCP Chatbot App with Docker and CI CD"
 A commit saves a snapshot of your staged project files in your local Git repository.
 It does not upload anything to GitHub yet.
+
 ************configure git 
 git config --global user.name "Saicharan Pamu"
 git config --global user.email "YOUR_GITHUB_EMAIL"
+
+git config --global user.name "saicharanpamu158-arch"
+git config --global user.email "saicharanpamu158@gmail.com"
+
+verify.
+git config --global --list
+
+nextcomit-
+git commit -m "Initial commit - MCP-Chat-bot with Docker and CI CD"
+done.
+------------instruction for comit--------------
+Take all the files you previously added using git add ..
+Save a snapshot of those staged files.
+Record the author name, email, date and time.
+Assign a unique commit ID.
+Add this snapshot to your local Git history.
+
+---------------Command	Purpose-----------------
+git init	Creates a local Git repository
+git add .	Stages project files
+git commit	Saves a snapshot locally
+git push	Uploads commits to GitHub
+
+**********************************************************
+Next step: Push to GitHub
+Run:
+git branch -M main
+This ensures your local branch is named main.
+Then run:
+git push -u origin main
+
+What will happen?
+1. Git connects to your GitHub repository.
+2. Uploads your committed project files.
+3. Creates the main branch on GitHub.
+4. Sets origin/main as the upstream branch for future pushes.
+Git Credential Manager may open a browser for GitHub authentication.
+
+issue above so
+
+Let's configure Git Credential Manager.
+Step 1: Run this command:
+git config --global credential.helper manager
+step 2: Verify:
+git config --global --get credential.helper
+It should display:
+manager
+
+
+now
+git push -u origin main
+
+
+fCES ISSUE
+git add .github/workflows/ci.yml
+git commit --amend --no-edit
+DID COMIT WITH LATESET
+
+set credenti use docker hub token same as git secret name and token
