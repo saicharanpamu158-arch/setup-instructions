@@ -143,3 +143,40 @@ git push
 
 
 docker run -d --name mcp-demo -p 8082:8000 sai158/mcp-chat-app:1.0
+
+
+
+8*888***********************************
+
+git init- intiitlaise new git reporistory I our project folder
+
+git status - project folders
+
+
+
+2: add files to git staging
+
+git add .
+
+verify staging files
+
+git status
+
+git commit -m "Initial commit -mcp chat app" - one of version
+
+
+
+git config --global user.name "saicharanpamu158-arch"
+git config --global user.email "saicharanpamu158@gmail.com"
+
+
+set branch -M main
+connect to hub
+git remote add orgin https://github.com/saicharanpamu158-arch/mcp-chatbot-app
+verify connection--- git remote -v
+
+git push uploads to remote github
+git push -u orgin main
+
+git hub might ask for authentication--
+
