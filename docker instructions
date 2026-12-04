@@ -136,3 +136,7 @@ DID COMIT WITH LATESET
 set credenti use docker hub token same as git secret name and token
 
 ruff check project_backend.py models.py server.py ui_calls_api.py --fix
+
+git add .
+git commit -m "Fix Ruff lint issues"
+git push
