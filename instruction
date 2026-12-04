@@ -1,0 +1,76 @@
+********Replace the details with your own GitHub information***************
+Step 2: Configure Git
+
+git config --global user.name "Your Name"
+git config --global user.email "your-email@gmail.com"
+git config --global --list
+
+Step 3: Initialize Git
+git init
+
+step 4: to check status
+git status
+
+Step 5: Create a GitHub repository
+1. Open https://github.com
+2. Log in to your GitHub account.
+3. Click New Repository.
+4. Repository name: mcp-chatbot-app
+5. Select Public or Private.
+6. Create an empty repository.
+Do not initialize it with a README, license or .gitignore when following this fresh-start procedure.
+Step 5: Connect the local project to GitHub
+Replace the username and repository name with your own.
+git remote add origin https://github.com/USERNAME/REPOSITORY.git
+
+Verify:
+git remote -v
+
+Step 7: Stage and commit the project
+Add files:
+git add .
+
+
+Verify:
+git status
+
+git commit -m "Initial commit - MCP Chatbot Application"
+
+Step 8: Push the project to GitHub
+git branch -M main
+git push -u origin main
+
+
+step9: generate the token in hub
+you will see user name and token generated.
+
+Step 10: Configure GitHub Secrets
+GitHub Actions needs Docker Hub credentials to publish images.
+Create Docker Hub access token
+1. Open https://hub.docker.com
+2. Log in.
+3. Open Account Settings.
+4. Go to Personal Access Tokens.
+5. Generate a new access token.
+6. Copy the token and keep it secure.
+Add secrets in GitHub
+1. Open your GitHub repository.
+2. Go to Settings.
+3. Select Secrets and variables.
+4. Select Actions.
+5. Click New repository secret.
+Create these two secrets:
+Secret name	Value
+DOCKER_USERNAME	Your Docker Hub username
+DOCKER_TOKEN	Your Docker Hub access token
+
+***************************to see the workflow*****************
+tep 11: Push the workflow file to GitHub
+Return to the VS Code terminal.
+git status
+Stage the workflow:
+git add .
+Commit:
+git commit -m "Add GitHub Actions CI-CD workflow"
+Push:
+git push
