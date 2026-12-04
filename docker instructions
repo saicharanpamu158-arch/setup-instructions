@@ -140,3 +140,6 @@ ruff check project_backend.py models.py server.py ui_calls_api.py --fix
 git add .
 git commit -m "Fix Ruff lint issues"
 git push
+
+
+docker run -d --name mcp-demo -p 8082:8000 sai158/mcp-chat-app:1.0
